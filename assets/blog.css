@@ -73,3 +73,7 @@ a:focus-visible{outline:3px solid var(--blog-gold);outline-offset:4px}
 .read-link span{margin-left:.35rem}
 @media(max-width:800px){.feature-card{grid-template-columns:1fr}.feature-image img{min-height:0;aspect-ratio:16/9}.contents ol{columns:1}}
 @media(max-width:600px){.blog-wrap{width:min(100% - 32px,1120px)}.header-inner{align-items:flex-start;flex-direction:column;gap:1rem;padding-block:1rem}.blog-header nav{width:100%;justify-content:space-between;gap:.5rem}.blog-header nav a{font-size:.8rem}.article-page{padding-top:2.5rem}.article-meta{display:block}.article-meta span{display:block;margin:.35rem 0}.takeaway,.contents{padding:1.2rem}.footer-inner{display:block;padding-block:1.8rem}.blog-footer{margin-top:4rem}}
+.article-prose .table-wrap{overflow-x:auto;margin:1.6rem 0}
+.article-prose table{width:100%;border-collapse:collapse;font-size:.98rem;line-height:1.55;background:#fff}
+.article-prose th,.article-prose td{border:1px solid #d9dfd7;padding:.7rem .9rem;text-align:left;vertical-align:top}
+.article-prose th{background:#e9f0e9;color:#124c31;font-weight:800}
