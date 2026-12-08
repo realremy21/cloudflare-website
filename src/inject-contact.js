@@ -25,6 +25,7 @@ const HEADER_ROUTES = new Set([
   '/solar-panel-maintenance-denver/', '/solar-panel-critter-guard-denver/',
   '/commercial-rooftop-solar-cleaning/', '/colorado-plug-in-balcony-solar/',
   '/robotics-pilot/', '/water-guidelines/',
+  '/blog/colorado-springs-solar-lawsuit-csu-net-metering/',
   '/blog/baaja-permitting-reform-congress-colorado-solar/',
   '/blog/what-detach-and-reset-should-cost-colorado/',
   '/blog/after-the-storm-solar-check-denver-november-2026/',
